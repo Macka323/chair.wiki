@@ -11,6 +11,10 @@ In the firs window or the dashboard we can se the chair and the sensor values pr
 
 ![image-20210211155147449](https://github.com/Macka323/chair/blob/main/images/image-20210211155147449.png?raw=true)- sitting property
 
+If all sensors light up yellow that means that no one is sitting
+
+<h1 style="background-color:Tomato;">.....</h1> 
+
 ### Dashboard (status)
 
 On the dashboard there is group called status, there you can find information about the status of the chair like how much time you have left to sit again on the chair or how much you have been sitting. And you have an indicator that show if you can sit on the chair. If the indicator is green that means they you are good to go you can sit on the chair, but if the indicator is red that means that you can't sit. 
