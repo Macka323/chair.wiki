@@ -13,7 +13,7 @@ In the firs window or the dashboard we can se the chair and the sensor values pr
 
 If all sensors light up yellow that means that no one is sitting
 
-<h1 style="background-color:Tomato;">.....</h1> 
+<h1 color="yellow">.....</h1> 
 
 ### Dashboard (status)
 
