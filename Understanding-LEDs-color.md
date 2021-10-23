@@ -1,6 +1,6 @@
 # LEDs 
 ## On the dashboard 
-gray = disabled 
+gray = disabled <br>
 blue = not sitting
 green - orange - red = sitting quality
 ## On the status led
