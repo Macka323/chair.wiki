@@ -23,4 +23,4 @@ sending commands to the ESP32 to control the LEDS
 | 256-511 | g value|
 | 512-767 | b value |
 | 768-1023 | brightness |
-| 1050-1060 | LEds animation|
+| 1050-1060 | LEDs animation|
