@@ -15,3 +15,12 @@
 |yellow |not sitting properly|4|1054|
 |red | forbidden sitting|5|1055|
 |none|clearing the leds |7|1057|
+
+sending commands to the ESP32 to control the LEDS
+|value | what it does |
+| --- | ---- |
+| 0-255 | r value|
+| 256-511 | g value|
+| 512-767 | b value |
+| 768-1023 | brightness |
+| 1050-1060 | LEds animation|
