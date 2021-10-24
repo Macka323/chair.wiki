@@ -14,4 +14,4 @@
 |green | sitting properly|3|1053|
 |yellow |not sitting properly|4|1054|
 |red | forbidden sitting|5|1055|
-||clearing the leds ||1057|
+||clearing the leds |7|1057|
