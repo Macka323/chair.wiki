@@ -1,5 +1,5 @@
-| Color | Status | Number |
-| ------ | ------ | ----- |
+| Color | Status | Number | Codes for esp32 |
+| ------ | ------ | ----- | ------ |
 | |On the dashboard ||
 | gray | disabled | 0|
 |blue | not sitting|1|
@@ -10,8 +10,8 @@
 |yellow | not sitting properly|4|
 |red | forbidden sitting|5|
 ||LEDs on the chair||
-|rainbow|idle|1|
-|green | sitting properly|3|
-|yellow |not sitting properly|4|
-|red | forbidden sitting|5|
+|rainbow|idle|1|1050|
+|green | sitting properly|3|1053|
+|yellow |not sitting properly|4|1054|
+|red | forbidden sitting|5|1055|
 
