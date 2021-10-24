@@ -1,5 +1,3 @@
-# LEDs 
-
 | Color | Status | Number |
 | ------ | ------ | ----- |
 | |On the dashboard ||
