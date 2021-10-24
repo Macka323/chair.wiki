@@ -16,11 +16,11 @@
 |red | forbidden sitting|5|1055|
 |none | clearing the LEDs |7|1057|
 
-sending commands to the ESP32 to control the LEDS
+# Sending commands to the ESP32 to control the LEDS
 |value | what it does |
 | --- | ---- |
 | 0-255 | r value|
 | 256-511 | g value|
 | 512-767 | b value |
-| 768-1023 | brightness |
+| 768-1023 | brightness | ### the default is 60
 | 1050-1060 | LEDs animation|
