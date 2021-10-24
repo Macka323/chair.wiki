@@ -1,16 +1,19 @@
 # LEDs 
-## On the dashboard 
-gray = disabled
-blue = not sitting 
-green - orange - red = sitting quality
-## On the status led
-blue = not sitting and ready to go
-green = sitting properly
-yellow = not sitting properly
-red = 
-## LEDs on the chair
-rainbow = idle
-green = sitting properly
-yellow = not sitting properly
-red = forbidden sitting
+
+| Color | Status | Number |
+| ------ | ------ | ----- |
+| |On the dashboard ||
+| gray | disabled | 0|
+|blue | not sitting|1|
+|green - orange - red | sitting quality|2|
+||On the status led||
+|blue | not sitting and ready to go|1|
+|green | sitting properly|3|
+|yellow | not sitting properly|4|
+|red | forbidden sitting|5|
+||LEDs on the chair||
+|rainbow|idle|1|
+|green | sitting properly|3|
+|yellow |not sitting properly|4|
+|red | forbidden sitting|5|
 
