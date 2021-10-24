@@ -14,7 +14,7 @@
 |green | sitting properly|3|1053|
 |yellow |not sitting properly|4|1054|
 |red | forbidden sitting|5|1055|
-|none|clearing the leds |7|1057|
+|none | clearing the LEDs |7|1057|
 
 sending commands to the ESP32 to control the LEDS
 |value | what it does |
