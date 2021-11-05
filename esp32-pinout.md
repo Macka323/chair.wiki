@@ -15,6 +15,8 @@ Battery	|	>	|	j.	|	>	| 14
 
 ![](https://github.com/Macka323/chair/blob/3c6e366ef7a8af97cf643a411a2dc518c741f27e/images/ESP32%20Dev%20Kit%20Pinout.png?raw=true)
 
+![](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/_images/esp32-devkitC-v4-pinout.png)
+
 | 1    |      | 2    |      | 3    |      | 4    |      |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | 1    | 256  | 257  | 512  | 513  | 768  | 769  | 1024 |
